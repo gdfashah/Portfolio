@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — CREATE &amp; DESIGN | Farhan Ali Shah</title>
+  <meta name="description" content="Explore selected case studies by Farhan Ali Shah (@gdfarhanalishah): FCMS 26-branch Web & Android App, FMUN 2025, Fazaia Investiture Ceremonies (2024–2026), UK & Canada websites, and AI campaigns.">
+  <meta name="author" content="Farhan Ali Shah">
+  <link rel="canonical" href="https://gdfashah.github.io/Portfolio/portfolio.html">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio — CREATE &amp; DESIGN">
+  <meta property="og:description" content="Curated case studies across Brand Identity, Institutional Events, Web & UI/UX, and AI Creative Direction.">
+  <meta property="og:url" content="https://gdfashah.github.io/Portfolio/portfolio.html">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Studio Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- UNIFIED HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="CREATE & DESIGN Home">
+        <span class="brand-mark" aria-hidden="true">CD</span>
+        <span class="brand-text">
+          <span class="brand-name">CREATE &amp; DESIGN</span>
+          <span class="brand-sub">Farhan Ali Shah</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link is-active" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm header-cta">Let's Talk →</a>
+        <button
+          type="button"
+          id="navToggle"
+          class="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobileBackdrop" class="mobile-backdrop" aria-hidden="true"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer-head">
+        <span class="brand-name">CREATE &amp; DESIGN</span>
+        <button type="button" id="mobileClose" class="mobile-close" aria-label="Close navigation menu">✕</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Home <span>01</span></a></li>
+        <li><a href="about.html" class="mobile-nav-link">About <span>02</span></a></li>
+        <li><a href="services.html" class="mobile-nav-link">Services <span>03</span></a></li>
+        <li><a href="portfolio.html" class="mobile-nav-link is-active">Portfolio <span>04</span></a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact <span>05</span></a></li>
+      </ul>
+    </div>
+    <div class="mobile-drawer-foot">
+      <a href="contact.html" class="btn btn-primary btn-full">Start a Project →</a>
+      <span class="brand-sub">@gdfarhanalishah · Pakistan · Remote Worldwide</span>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Selected Work</span>
+        <h1 class="page-hero-title">Case studies across brand, events, web &amp; AI.</h1>
+        <p class="page-hero-desc">
+          Filter by discipline and click any project to inspect the full Challenge, Approach, and Result breakdown.
+        </p>
+      </div>
+    </section>
+
+    <!-- FILTERABLE PORTFOLIO GRID -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+            All Projects <span class="filter-count">10</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="branding" aria-pressed="false">
+            Branding <span class="filter-count">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+            Web / UI <span class="filter-count">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="events" aria-pressed="false">
+            Print / Events <span class="filter-count">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="social" aria-pressed="false">
+            Social Media <span class="filter-count">0</span>
+          </button>
+        </div>
+
+        <div id="portfolioGrid" class="portfolio-grid">
+          <!-- Populated dynamically by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <span class="eyebrow">Have a Similar Project?</span>
+          <h2>Let's turn your brief into a flagship case study.</h2>
+          <p>
+            Available for branding systems, WordPress &amp; UI/UX builds, institutional events, and AI video ad campaigns.
+          </p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary">Start a Conversation →</a>
+            <a href="services.html" class="btn btn-secondary">Explore Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CASE STUDY MODAL -->
+  <div id="projectModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="project-modal">
+      <div class="modal-header">
+        <div>
+          <span id="modalProjectCategory" class="project-cat">Category</span>
+          <h2 id="modalProjectTitle" style="font-size: 1.25rem; margin-top: 2px;">Project Title</h2>
+        </div>
+        <button type="button" id="modalCloseBtn" class="modal-close" aria-label="Close project details">✕</button>
+      </div>
+
+      <div id="modalProjectMedia" class="modal-media"></div>
+
+      <div class="modal-body">
+        <div class="modal-meta-grid">
+          <div class="modal-meta-item">
+            <span>Client</span>
+            <strong id="modalProjectClient">—</strong>
+          </div>
+          <div class="modal-meta-item">
+            <span>Role</span>
+            <strong id="modalProjectRole">—</strong>
+          </div>
+          <div class="modal-meta-item">
+            <span>Year</span>
+            <strong id="modalProjectYear">—</strong>
+          </div>
+        </div>
+
+        <div class="modal-case-grid">
+          <div class="modal-case-box">
+            <h4>01 · Challenge</h4>
+            <p id="modalProjectChallenge"></p>
+          </div>
+          <div class="modal-case-box">
+            <h4>02 · Approach</h4>
+            <p id="modalProjectApproach"></p>
+          </div>
+          <div class="modal-case-box">
+            <h4>03 · Result</h4>
+            <p id="modalProjectResult"></p>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <div id="modalProjectTools" class="project-tags"></div>
+          <a id="modalProjectLive" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            Visit Live Site ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- UNIFIED FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">CD</span>
+            <span class="brand-text">
+              <span class="brand-name">CREATE &amp; DESIGN</span>
+              <span class="brand-sub">Farhan Ali Shah</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            15+ years of design leadership across Brand Identity, Institutional Events, Web &amp; UI/UX, and AI Creative Direction.
+          </p>
+          <span class="footer-handle">@gdfarhanalishah</span>
+          <div class="social-row">
+            <a class="social-btn" href="https://www.linkedin.com/in/farhanalishah/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="images/linkedin.png" alt="LinkedIn" width="20" height="20">
+            </a>
+            <a class="social-btn" href="https://www.facebook.com/gdfarhanalishah" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <img src="images/facebook.png" alt="Facebook" width="20" height="20">
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Disciplines</h3>
+          <ul>
+            <li><a href="services.html#branding">Brand Identity</a></li>
+            <li><a href="services.html#events">Event &amp; Print Design</a></li>
+            <li><a href="services.html#uiux">Web &amp; UI/UX Design</a></li>
+            <li><a href="services.html#social">Social &amp; AI Direction</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Direct Contact</h3>
+          <ul>
+            <li><a href="mailto:farhan.branddesigner@gmail.com">farhan.branddesigner@gmail.com</a></li>
+            <li><a href="https://wa.me/923339268848" target="_blank" rel="noopener noreferrer">+92 333 9268848 (WhatsApp)</a></li>
+            <li><a href="contact.html">Book a Consultation →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Farhan Ali Shah · CREATE &amp; DESIGN. All rights reserved.</p>
+        <p>Pakistan · Working Remotely Worldwide</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
