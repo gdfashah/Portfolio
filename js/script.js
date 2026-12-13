@@ -88,7 +88,7 @@ const PORTFOLIO_PROJECTS = [
     result:
       'Set the institutional design benchmark across consecutive flagship ceremonies at Fazaia Inter College E-9 Islamabad and nationwide leadership summits.',
     tools: ['CorelDRAW', 'Photoshop', 'Illustrator', 'Event Branding'],
-    liveUrl: ''
+    liveUrl: 'www.fcms.edu.pk'
   },
   {
     id: 'accounting-solutions-uk',
@@ -108,7 +108,7 @@ const PORTFOLIO_PROJECTS = [
     result:
       'Launched a polished UK corporate presence that strengthens client credibility and simplifies consultation inquiries.',
     tools: ['WordPress', 'UI Design', 'CSS3', 'SEO Structure'],
-    liveUrl: 'https://accountingsolutionsuk.co.uk/'
+    liveUrl: 'https://accounting-solutionsuk.com/'
   },
   {
     id: 'prior-security-uk',
@@ -188,7 +188,7 @@ const PORTFOLIO_PROJECTS = [
     result:
       'Equipped the product launch with a unified SaaS brand kit plus dual Meta video ad variants optimized for WhatsApp lead generation.',
     tools: ['Brand Identity', 'Illustrator', 'AI Video', 'Motion Graphics'],
-    liveUrl: ''
+    liveUrl: 'http://www.ips.somee.com/fcadmin'
   },
   {
     id: 'prompt-studio-500',
