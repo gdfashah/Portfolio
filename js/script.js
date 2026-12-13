@@ -88,7 +88,7 @@ const PORTFOLIO_PROJECTS = [
     result:
       'Set the institutional design benchmark across consecutive flagship ceremonies at Fazaia Inter College E-9 Islamabad and nationwide leadership summits.',
     tools: ['CorelDRAW', 'Photoshop', 'Illustrator', 'Event Branding'],
-    liveUrl: 'www.fcms.edu.pk'
+    liveUrl: 'https://www.fcms.edu.pk/'
   },
   {
     id: 'accounting-solutions-uk',
@@ -188,7 +188,7 @@ const PORTFOLIO_PROJECTS = [
     result:
       'Equipped the product launch with a unified SaaS brand kit plus dual Meta video ad variants optimized for WhatsApp lead generation.',
     tools: ['Brand Identity', 'Illustrator', 'AI Video', 'Motion Graphics'],
-    liveUrl: 'http://www.ips.somee.com/fcadmin'
+    liveUrl: ''
   },
   {
     id: 'prompt-studio-500',
@@ -612,7 +612,7 @@ function initContactForm() {
 
     try {
       // If connected to Formspree / Web3Forms, submit via fetch
-      if (endpoint && !endpoint.includes('YOUR_FORM_ID')) {
+      if (/^https:\/\/(formspree\.io|api\.web3forms\.com)\//.test(endpoint) && !endpoint.includes('YOUR_FORM_ID')) {
         const res = await fetch(endpoint, {
           method: 'POST',
           body: new FormData(form),
